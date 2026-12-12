@@ -1,0 +1,74 @@
+{
+  "schemaVersion": "13.0",
+  "exportedAt": "2026-12-12T00:00:00.000Z",
+  "description": "Illustrative state-owned industrial holding snapshot reproducing Section 3 of the SoftwareX manuscript (parent board ceiling = 50B tomans; Rule-to-Allocation Gap across 3 layers; TRL-5 predictive-maintenance pilot routed to General Assembly).",
+  "mainState": {
+    "theme": "light",
+    "texture": "nano",
+    "motion": "on",
+    "holdingName": "هلدینگ صنعتی نمونه (مثال مقاله SoftwareX)",
+    "holdingType": "صنعتی و تولیدی",
+    "th1": 15,
+    "th2": 50,
+    "isoLayer": "1",
+    "caseLayout": "board",
+    "daysToAsm": 30,
+    "scores": [
+      4,
+      4,
+      4,
+      3,
+      2,
+      3,
+      2,
+      2,
+      2,
+      2,
+      2
+    ],
+    "cases": [
+      {
+        "id": "case-demo-1",
+        "title": "پایلوت نگهداری و تعمیرات پیش‌بینانه تجهیزات دوار (TRL 5)",
+        "subsidiary": "شرکت تابعه انرژی الف",
+        "nature": "newbiz",
+        "amount": 65,
+        "stage": "در حال پایلوت",
+        "isoLayer": "3",
+        "kpi": "کاهش ۱۵ درصدی توقف اضطراری خطوط طی ۱۸ ماه با پرداخت مرحله‌ای"
+      },
+      {
+        "id": "case-demo-2",
+        "title": "پایش آنلاین مصرف انرژی کوره و بهینه‌سازی فرآیند",
+        "subsidiary": "شرکت تابعه تولیدی ب",
+        "nature": "capex",
+        "amount": 28,
+        "stage": "آماده مجمع",
+        "isoLayer": "2",
+        "kpi": "کاهش ۶ درصدی مصرف انرژی ویژه طی ۱۲ ماه"
+      },
+      {
+        "id": "case-demo-3",
+        "title": "بومی‌سازی حسگر دما و فشار خط بسته‌بندی",
+        "subsidiary": "شرکت تابعه صنعتی ج",
+        "nature": "quick",
+        "amount": 9,
+        "stage": "در حال پایلوت",
+        "isoLayer": "1",
+        "kpi": "کاهش ۲۰ درصدی توقف اضطراری خط در ۶ ماه"
+      }
+    ]
+  },
+  "ecoState": {
+    "scores": [
+      3,
+      2,
+      2,
+      2,
+      2
+    ],
+    "flow": "outside-in",
+    "equity": "equity",
+    "asym": "high"
+  }
+}

@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use MELAK in your research or institutional governance workflows, please cite it as below."
+title: "MELAK: A local-first decision-support platform for technology governance in state-owned holding companies"
+version: "13.0"
+date-released: "2026-12-12"
+license: MIT
+authors:
+  - family-names: "Shahmoradi"
+    given-names: "Farid"
+    affiliation: "Department of Public Administration, University of Sistan and Baluchestan, Zahedan, Iran"
+url: "https://is.gd/melak_v13"
+keywords:
+  - technology governance
+  - state-owned holding companies
+  - decision-support system
+  - local-first web application
+  - innovation management
+  - corporate governance

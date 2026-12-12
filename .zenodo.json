@@ -1,0 +1,22 @@
+{
+  "title": "MELAK (v13.0): A local-first decision-support platform for technology governance in state-owned holding companies",
+  "upload_type": "software",
+  "version": "13.0",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Shahmoradi, Farid",
+      "affiliation": "Department of Public Administration, University of Sistan and Baluchestan, Zahedan, Iran"
+    }
+  ],
+  "description": "MELAK (v13.0) is a self-contained, local-first, zero-server HTML5/CSS3/ES6 web application engineered to operationalise a three-layer technology governance framework for state-owned holding companies. It integrates executive KPI monitoring, dual-axis subsidiary screening, TRL-matched financing gates, 11-axis equal-weight governance self-assessment with real-time Rule-to-Allocation Gap detection, public-law guardrails, unified JSON backup/restore, and offline RTL Word document generation.",
+  "keywords": [
+    "Technology governance",
+    "State-owned holding companies",
+    "Decision-support system",
+    "Local-first web application",
+    "Innovation management",
+    "Corporate governance",
+    "SoftwareX"
+  ]
+}
